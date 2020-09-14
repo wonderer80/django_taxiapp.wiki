@@ -11,3 +11,10 @@ Welcome to the django_taxiapp wiki!
 ### User
 * type<passenger, driver>
 * email
+
+### Dispatch
+* passenger_id
+* driver_id
+* address
+* reserved_at
+* accepted_at
