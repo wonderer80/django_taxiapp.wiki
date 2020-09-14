@@ -6,3 +6,8 @@ Welcome to the django_taxiapp wiki!
 * 목록 조회
 * 택시 배차 요청
 * 기사 배차
+
+## Model
+### User
+* type<passenger, driver>
+* email
